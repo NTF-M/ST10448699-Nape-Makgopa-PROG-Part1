@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1>Welcome to the Contract Monthly Claim System</h1>
+
+<p>Please log in as a Lecturer or Admin to continue.</p>
+
+<a href="@Url.Action("Index","Home",new{})">Lecturer</a>
+<a href="/Claim/Submit" class="btn btn-primary">Lecturer - Submit Claim</a>
+<a href="/Admin/VerifyClaims" class="btn btn-secondary">Admin - Verify Claims</a>
